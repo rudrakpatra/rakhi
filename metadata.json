@@ -1,0 +1,6 @@
+{
+  "name": "Raksha Bandhan AI - Virtual Rakhi Ceremony",
+  "description": "Snap a photo of your wrist, send it to your sister, and let her choose and tie an authentic Rakhi overlaid on your wrist using AI with festive rituals and celebrations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
